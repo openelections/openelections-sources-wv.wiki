@@ -8,7 +8,7 @@ Here is the process we follow when asking for precinct-level election results. F
 Here's how the process works for a county:
 
 1. Check the county's website. Usually that means finding the clerk's section or the election administrator's section. See if they have posted results online. If so, grab those files. This probably won't be an option for some counties.
-2. If not, if there's an email address for the clerk or election administrator, send an email. Here's a template:
+2. If not, if there's an email address for the clerk or election administrator [on this list](https://sos.wv.gov/elections/VoterRegistration/Pages/ClerkDirectory.aspx), send an email. Here's a template:
 
 ```Hi,
 
@@ -19,7 +19,7 @@ Thank you,
 OpenElections
 ```
 
-3. If you don't find an email address or we've already tried email without a response, call the phone number for the clerk or election administrator. You can use the template above as a guide for what to say. Leave a voicemail if you need to.
+3. If you don't find an email address or we've already tried email without a response, call the phone number for the clerk or election administrator [from this list](https://sos.wv.gov/elections/VoterRegistration/Pages/ClerkDirectory.aspx). You can use the template above as a guide for what to say. Leave a voicemail if you need to.
 4. If the person offers to email results files to you, tell them to send them to openelections@gmail.com. If they ask to fax them, our number is 301-971-4453. If they ask for a mailing address, email us at openelections@gmail.com and we'll be in touch with them.
 5. If the person you speak to tells you that there's a fee for election results, ask how much it will cost, and what methods of payment they accept. Then email us at openelections@gmail.com with that information and we'll take it from there.
 
